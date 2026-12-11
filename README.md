@@ -39,6 +39,3 @@ Bu proje, yapay zekâ ve veri tabanı teknolojilerinin bir web uygulaması
 
 Kullanılacak teknolojiler proje geliştirme sürecinde belirlenecektir.
 
-## Proje Durumu
-
-🟡 Planlama ve tasarım aşamasında.
