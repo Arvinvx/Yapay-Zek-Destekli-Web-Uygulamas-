@@ -2,7 +2,7 @@
 
 ## Proje Hakkında
 
-Bu proje, yapay zekâ ve veri tabanı teknolojilerinin bir web uygulaması içerisinde birleştirilmesini amaçlayan bir okul projesidir.
+Bu proje, yapay zekâ ve veri tabanı teknolojilerinin bir web uygulaması
 
 ## Projenin Amaçları
 
