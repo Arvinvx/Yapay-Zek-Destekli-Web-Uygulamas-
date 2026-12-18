@@ -40,29 +40,14 @@ Bu proje, yapay zekâ ve veri tabanı teknolojilerini bir web uygulamasında bir
 Kullanılacak teknolojiler proje geliştirme sürecinde belirlenecektir.
 
 
-## Veritabanı Dersi Proje Ödevi — 25 Aralık 2026
+## Veritabanı Bileşeni
 
-Bu aşamada kullanıcı, sohbet ve mesaj tabloları oluşturulmuş, örnek veriler eklenmiş ve kümeleme sorguları hazırlanmıştır.
+SQL dosyaları ve ER diyagramı [dbms](https://github.com/Arvinvx/dbms) deposunda tutulmaktadır. Bu depo `database/` dizinine Git submodule olarak bağlanmıştır.
 
-| Dosya | Açıklama |
-|---|---|
-| [schema.sql](schema.sql) | Tablolar ve ilişkiler |
-| [insert.sql](insert.sql) | Örnek veri ekleme sorguları |
-| [aggregation.sql](aggregation.sql) | COUNT, AVG, SUM, MIN, MAX, GROUP BY, HAVING |
-| [ER-diagram.md](ER-diagram.md) | Varlık-ilişki diyagramı |
+```bash
+git clone --recurse-submodules https://github.com/Arvinvx/Yapay-Zek-Destekli-Web-Uygulamas-.git
+```
 
-### Çalıştırma
+Mevcut klonlarda: `git submodule update --init --recursive`.
 
-Boş bir SQL veritabanında sırasıyla schema.sql, insert.sql ve aggregation.sql dosyalarını çalıştırın. SQLite kullanılıyorsa yabancı anahtar denetimi için önce `PRAGMA foreign_keys = ON;` komutunu çalıştırın.
-
-### Test sonuçları
-
-SQLite üzerinde test edilmiştir: 3 kullanıcı, 4 sohbet, 5 mesaj. Ortalama mesaj uzunluğu 16.6, toplam 83, minimum 10, maksimum 31 karakterdir. Kullanıcı başına sohbet sayıları 2, 1, 1 olarak bulunmuştur. Birden fazla sohbeti olan kullanıcı ID'si 1'dir. Yabancı anahtar ihlali bulunmamıştır.
-
-Bu teslim veritabanı aşamasını kapsamaktadır; web arayüzü ve yapay zekâ entegrasyonu henüz uygulanmamıştır.
-
-GitHub: https://github.com/Arvinvx/Yapay-Zek-Destekli-Web-Uygulamas-
-
-## Bağlantılı Veritabanı Projesi
-
-Veritabanı bileşeninin ayrı deposu: [dbms](https://github.com/Arvinvx/dbms). SQL dosyaları bu depoda da bulunmaktadır. Web uygulamasıyla çalışma zamanı bağlantısı henüz geliştirilmemiştir.
+Veritabanı kurulum talimatları database/README.md dosyasındadır. Web uygulamasının çalışma zamanı bağlantısı henüz geliştirilmemiştir.
