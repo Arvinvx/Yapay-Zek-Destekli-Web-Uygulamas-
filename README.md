@@ -2,7 +2,7 @@
 
 ## Proje Hakkında
 
-Bu proje, yapay zekâ ve veri tabanı teknolojilerinin bir web uygulaması
+Bu proje, yapay zekâ ve veri tabanı teknolojilerini bir web uygulamasında birleştirmeyi amaçlamaktadır.
 
 ## Projenin Amaçları
 
@@ -39,3 +39,26 @@ Bu proje, yapay zekâ ve veri tabanı teknolojilerinin bir web uygulaması
 
 Kullanılacak teknolojiler proje geliştirme sürecinde belirlenecektir.
 
+
+## Veritabanı Dersi Proje Ödevi — 25 Aralık 2026
+
+Bu aşamada kullanıcı, sohbet ve mesaj tabloları oluşturulmuş, örnek veriler eklenmiş ve kümeleme sorguları hazırlanmıştır.
+
+| Dosya | Açıklama |
+|---|---|
+| [schema.sql](schema.sql) | Tablolar ve ilişkiler |
+| [insert.sql](insert.sql) | Örnek veri ekleme sorguları |
+| [aggregation.sql](aggregation.sql) | COUNT, AVG, SUM, MIN, MAX, GROUP BY, HAVING |
+| [ER-diagram.md](ER-diagram.md) | Varlık-ilişki diyagramı |
+
+### Çalıştırma
+
+Boş bir SQL veritabanında sırasıyla schema.sql, insert.sql ve aggregation.sql dosyalarını çalıştırın. SQLite kullanılıyorsa yabancı anahtar denetimi için önce `PRAGMA foreign_keys = ON;` komutunu çalıştırın.
+
+### Test sonuçları
+
+SQLite üzerinde test edilmiştir: 3 kullanıcı, 4 sohbet, 5 mesaj. Ortalama mesaj uzunluğu 16.6, toplam 83, minimum 10, maksimum 31 karakterdir. Kullanıcı başına sohbet sayıları 2, 1, 1 olarak bulunmuştur. Birden fazla sohbeti olan kullanıcı ID'si 1'dir. Yabancı anahtar ihlali bulunmamıştır.
+
+Bu teslim veritabanı aşamasını kapsamaktadır; web arayüzü ve yapay zekâ entegrasyonu henüz uygulanmamıştır.
+
+GitHub: https://github.com/Arvinvx/Yapay-Zek-Destekli-Web-Uygulamas-
