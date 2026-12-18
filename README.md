@@ -44,10 +44,5 @@ Kullanılacak teknolojiler proje geliştirme sürecinde belirlenecektir.
 
 SQL dosyaları ve ER diyagramı [dbms](https://github.com/Arvinvx/dbms) deposunda tutulmaktadır. Bu depo `database/` dizinine Git submodule olarak bağlanmıştır.
 
-```bash
-git clone --recurse-submodules https://github.com/Arvinvx/Yapay-Zek-Destekli-Web-Uygulamas-.git
-```
-
-Mevcut klonlarda: `git submodule update --init --recursive`.
 
 Veritabanı kurulum talimatları database/README.md dosyasındadır. Web uygulamasının çalışma zamanı bağlantısı henüz geliştirilmemiştir.
