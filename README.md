@@ -62,3 +62,7 @@ SQLite üzerinde test edilmiştir: 3 kullanıcı, 4 sohbet, 5 mesaj. Ortalama me
 Bu teslim veritabanı aşamasını kapsamaktadır; web arayüzü ve yapay zekâ entegrasyonu henüz uygulanmamıştır.
 
 GitHub: https://github.com/Arvinvx/Yapay-Zek-Destekli-Web-Uygulamas-
+
+## Bağlantılı Veritabanı Projesi
+
+Veritabanı bileşeninin ayrı deposu: [dbms](https://github.com/Arvinvx/dbms). SQL dosyaları bu depoda da bulunmaktadır. Web uygulamasıyla çalışma zamanı bağlantısı henüz geliştirilmemiştir.
